@@ -1,0 +1,12 @@
+node_modules/
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+.env
+.env.local
+deployments/local/
+
+# Internal-only docs (never publish)
+AUDIT-INTERNAL-*.md

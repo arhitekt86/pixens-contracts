@@ -1,0 +1,28 @@
+{
+  "network": "bscMainnet",
+  "chainId": 56,
+  "contracts": {
+    "PixensGenesis": "0xA3f51734fF29BF15DCd90529eD22De9F60cF76f0",
+    "PixensPets": "0x67975bAB98378C543EF88912ea39040609e10E03",
+    "PixensEggs": "0x7233326Aa6D000B1Fc75c74185387Acc0472e79f",
+    "PixensBreeding": "0x26cfC24199fc251df7e1A0583913664F5abf614d",
+    "PixensMarketplace": "0x6078f470B5FEC39e6627B8a08Ad171b182A65Fb9",
+    "PixensAuctions": "0x7B6ba741B114a9E7fF05C9425577b48671D3032B",
+    "PixensPresale": "0x76D430F35f73B6Af8C72BCdF2aF0D40f6478B540"
+  },
+  "deployer": "0xA48760BBf5e86b18E4faF8228eb9e08a24CB0762",
+  "deployedAt": "2026-05-10T22:52:42.855Z",
+  "notes": {
+    "minimalDeployedAt": "2026-05-10T22:40:12.896Z",
+    "minimalDeployReason": "Day-1 mainnet — only Pixen + Pet NFT contracts. Tournament/VRF/Auctions/Marketplace/Eggs/Breeding pending Grega approval per R35.",
+    "phase2DeployedAt": "2026-05-10T22:52:42.855Z",
+    "phase2DeployReason": "Eggs + Breeding + Marketplace + Auctions. Tournament/VRF skipped per Grega R35 (UI locked / no active consumers).",
+    "presaleDeployedAt": "2026-05-10T23:02:35.297Z",
+    "presaleDeployReason": "Mainnet launch — 30/20/20 day stages, immediate Stage 1 start, no saleToken yet (real $PIXENS deploy + setSaleToken + enableClaims = post-presale TGE day).",
+    "presaleStageWindowsISO": {
+      "stage1": "2026-05-10T23:02:32.000Z → 2026-06-09T23:02:32.000Z",
+      "stage2": "2026-06-09T23:02:32.000Z → 2026-06-29T23:02:32.000Z",
+      "stage3": "2026-06-29T23:02:32.000Z → 2026-07-19T23:02:32.000Z"
+    }
+  }
+}

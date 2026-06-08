@@ -1,0 +1,52 @@
+{
+  "network": "bscTestnet",
+  "chainId": 97,
+  "deployer": "0xA48760BBf5e86b18E4faF8228eb9e08a24CB0762",
+  "deployedAt": "2026-05-10T21:02:17.187Z",
+  "contracts": {
+    "PixensGenesis": "0x4AEC678b68A855b523664329C8ec995ADBc78B32",
+    "PixensPets": "0x7c1C131Fc02b87db8F115B642e33465e444a2b7b",
+    "PixensEggs": "0x05B9f24C54c3F9F66c962c65bBCDb695624b5603",
+    "PixensBreeding": "0x26F3e317C529178e161b05c9b4773d46DC7dbE37",
+    "PixensTournament": "0x278cCcDeE8F22BD441a6b94DF1C3EDC61E2061A0",
+    "PixensMarketplace": "0x92eeD9De4FE4B42d074220aAB08e518053824753",
+    "PixensAuctions": "0x21aa38fB4dEe92b68B55feA6B62445556992dfd9",
+    "PixensVRF": "0x6f1aA0D295F18770Fd2301eDB047Fb78Ce2af420",
+    "PixensPresale": "0x61A9e9E2e6B516A5eA68bE54459a4908A607c205"
+  },
+  "notes": {
+    "presaleDeployedAt": "2026-05-10T21:56:39.477Z",
+    "presaleDeployReason": "Partial deploy of PixensPresale.sol — stages 10min each for testnet QA",
+    "presaleConstructorArgs": [
+      "0x4AEC678b68A855b523664329C8ec995ADBc78B32",
+      "0x2514895c72f50D8bd4B4F9b1110F0D6bD2c97526",
+      [
+        [
+          "18000000000000000",
+          "60000000000000000000000000",
+          "0",
+          "1778450195",
+          "1778450795",
+          "10000"
+        ],
+        [
+          "24000000000000000",
+          "80000000000000000000000000",
+          "0",
+          "1778450795",
+          "1778451395",
+          "7500"
+        ],
+        [
+          "30000000000000000",
+          "60000000000000000000000000",
+          "0",
+          "1778451395",
+          "1778451995",
+          "5000"
+        ]
+      ]
+    ],
+    "presaleStageDurationS": 600
+  }
+}
